@@ -1,0 +1,24 @@
+﻿variable_key,source_column,transform,label_en,label_ko,role,expected_direction
+ext__urban_population_share,ext__urban_population_share,none,Urban population share (%),도시지역 인구 비율,forced,통제
+ext__physicians_per_1000,ext__physicians_per_1000,none,"Physicians per 1,000",의사 1천 명당,forced,통제
+ext__sex_ratio,ext__sex_ratio,none,Sex ratio (men per 100 women),성비,forced,통제
+ext__fiscal_independence,ext__fiscal_independence,none,Fiscal autonomy (%),재정자주도,forced,통제
+ext__pop80_share,ext__pop80_share,none,Population aged 80+ (%),80세 이상 비율,forced,통제
+ext__walking_rate,ext__walking_rate,none,Walking practice rate (%),걷기 실천율,hypothesis,+ (신체활동: 걷기 실천이 많은 지역 = 건강 행동·의료 접촉이 함께 많아 검사 수진도 높음)
+ext__moderate_pa_rate,ext__moderate_pa_rate,none,Moderate-or-vigorous physical activity rate (%),중강도 이상 신체활동 실천율,hypothesis,+ (신체활동: 중강도 이상 실천 = 건강 행동 묶음)
+ext__public_sport_fac_per100k,ext__public_sport_fac_per100k,none,"Public sports facilities per 100,000",공공체육시설 10만 명당,hypothesis,+ (체육시설: 공공체육시설 밀도 = 생활 기반·지자체 건강 투자 지표)
+ext__glucose_awareness_rate,ext__glucose_awareness_rate,none,Awareness of own blood glucose level (%),혈당수치 인지율,hypothesis,+ (자기 혈당 수치 인지 = 당뇨 관리 지식·검사 접촉)
+ext__dm_treatment_rate,ext__dm_treatment_rate,none,Treatment rate among adults with diagnosed diabetes (%),당뇨 진단자 치료율,hypothesis,"+ (진단자 치료율 = 정기 진료 유지, 검사 기회)"
+ext__dm_diagnosis_rate,ext__dm_diagnosis_rate,none,"Diagnosed diabetes prevalence, age 30+ (%)",당뇨 진단 경험률,hypothesis,"+ (진단 경험률 = 지역 당뇨 부담, 관리 체계·전문 진료 집중)"
+ext__im_specialists_per100k,ext__im_specialists_per100k,none,"Internal medicine specialists per 100,000",내과 전문의 10만 명당,hypothesis,+ (내과 전문의 밀도 = 소변 알부민 검사 처방 주체 접근)
+ext__screening_uptake,ext__screening_uptake,none,General health screening uptake (%),일반건강검진 수검률,hypothesis,+ (일반건강검진 수검률 = 예방 서비스 이용 성향)
+ext__tertiary_educated_share,ext__tertiary_educated_share,none,Tertiary-educated share (%),대졸 이상 비율,hypothesis,+ (대졸 이상 비율 = 건강 문해력)
+ext__basic_livelihood_rate,ext__basic_livelihood_rate,none,Basic livelihood recipients (%),기초생활 수급률,hypothesis,"- (기초생활 수급률 = 박탈, 관리 공백)"
+ext__living_alone_elderly,ext__living_alone_elderly,none,Older adults living alone (%),노인 1인 가구 비율,hypothesis,"- (노인 1인 가구 = 사회적 지원 부족, 정기 검사 누락)"
+ext__hit_and_run_rate,ext__hit_and_run_rate,none,Hit-and-run crash rate,뺑소니 사고율,negative,0(연관 없음 기대)
+ext__traffic_culture_index,ext__traffic_culture_index,none,Traffic culture index,교통문화지수,negative,0(연관 없음 기대)
+ext__fires_per_10000,ext__fires_per_10000,none,"Fires per 10,000",화재 1만 명당,negative,0(연관 없음 기대)
+ext__public_health_use_rate,ext__public_health_use_rate,none,Public health centre use rate (%),보건기관 이용률,sensitivity_only,민감도 전용
+ext__clinics_per100k,ext__clinics_per100k,none,"Clinics per 100,000",의원 10만 명당,sensitivity_only,민감도 전용
+ext__smoking_rate,ext__smoking_rate,none,Current smoking (%),현재흡연율,sensitivity_only,민감도 전용
+ext__high_risk_drinking,ext__high_risk_drinking,none,High-risk drinking (%),고위험음주율,sensitivity_only,민감도 전용

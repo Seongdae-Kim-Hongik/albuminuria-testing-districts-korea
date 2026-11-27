@@ -1,0 +1,22 @@
+{
+  "title": "Who gets the annual kidney test? Glucose awareness, ongoing treatment, and living alone in the geography of albuminuria testing among Korean adults with diabetes",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Kim, Seongdae",
+      "affiliation": "Hongik University",
+      "orcid": "0000-0002-1525-0091"
+    }
+  ],
+  "description": "Code-only archive (no data) for a spatiotemporal Fay-Herriot analysis of annual microalbuminuria testing among adults with diagnosed diabetes across 229 Korean districts, 2011-2024.",
+  "keywords": [
+    "albuminuria",
+    "diabetic kidney disease",
+    "small-area estimation",
+    "Fay-Herriot",
+    "INLA",
+    "Korea"
+  ]
+}
